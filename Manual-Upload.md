@@ -15,7 +15,8 @@
    - Store artifacts
 
 ## Example Upload
-[Screenshot/GIF of upload process]
+<img width="1298" alt="Screen Shot 2025-01-18 at 1 21 46 AM" src="https://github.com/user-attachments/assets/f7d35af7-ba80-43c0-9d89-0fa5d17265bb" />
+
 
 ## Viewing Results
 - Check the Actions tab for conversion status
